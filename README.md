@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-9200f8?style=for-the-badge&labelColor=080808" alt="Portfolio angelovds.me"></a>
+  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-fc5d5d?style=for-the-badge&labelColor=080808" alt="Portfolio angelovds.me"></a>
   <a href="https://www.linkedin.com/in/angelo-ventura-de-sousa-421104439"><img src="https://img.shields.io/badge/LinkedIn-Mon%20profil-f5f5f0?style=for-the-badge&labelColor=080808" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Alternance-CCS%20SAM%20·%20Crédit%20Mutuel-9200f8?style=for-the-badge&labelColor=080808" alt="En alternance au CCS SAM, Crédit Mutuel">
+  <img src="https://img.shields.io/badge/Alternance-CCS%20·%20Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="En alternance chez CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
 </p>
 
 ---
@@ -21,38 +21,38 @@ Je suis venu à l'informatique par les jeux vidéo et le matériel PC. En format
 <p align="center"><img src="assets/sp4wn-2.svg" alt="02 Alternance" width="100%"></p>
 
 <p>
-<img src="https://img.shields.io/badge/Crédit%20Mutuel-CCS%20SAM-9200f8?style=for-the-badge&labelColor=080808" alt="Crédit Mutuel, CCS SAM">
-<img src="https://img.shields.io/badge/Service-Assistance%20matérielle-9200f8?style=for-the-badge&labelColor=080808" alt="Assistance matérielle">
-<img src="https://img.shields.io/badge/Appels-CTI%20Bar-f5f5f0?style=for-the-badge&labelColor=080808" alt="Prise d'appels via la CTI Bar">
+<img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
+<img src="https://img.shields.io/badge/Service-Assistance%20matérielle%20%28SAM%29-fc5d5d?style=for-the-badge&labelColor=080808" alt="Service assistance matérielle (SAM)">
+<img src="https://img.shields.io/badge/Appels-CTI%20Barre-f5f5f0?style=for-the-badge&labelColor=080808" alt="Prise d'appels via la CTI Barre">
 <img src="https://img.shields.io/badge/Lieu-Nantes-f5f5f0?style=for-the-badge&labelColor=080808" alt="Nantes">
 </p>
 
-En parallèle de mon BTS, je suis en **alternance au CCS SAM du Crédit Mutuel**, dans le service **assistance matérielle**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne. De notre côté, on **décroche via la CTI Bar**, directement sur notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie aux **mainteneurs (EIS)**, qui interviennent sur place.
+Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du groupe « Crédit Mutuel Alliance Fédérale »**, dans le service **assistance matérielle (SAM)**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne. De notre côté, on **décroche via la CTI Barre**, directement depuis notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie au **mainteneur (EIS)**, qui intervient sur place.
 
 | Mission | Ce que je fais |
 |---|---|
-| **Prise d'appels** | Réponse aux appels des collaborateurs en décrochant via la CTI Bar sur mon poste de travail, puis prise en charge de leur problème |
+| **Prise d'appels** | Réponse aux appels des collaborateurs en décrochant via la CTI Barre depuis mon poste de travail, puis prise en charge de leur problème |
 | **Assistance à distance** | Prise en main à distance des postes pour diagnostiquer et résoudre les problèmes, sans se déplacer |
 | **Postes de travail** | Diagnostic et dépannage des PC portables professionnels, des unités centrales, des écrans déportés et des dockings |
-| **Périphériques** | Prise en charge des téléphones pro, souris, claviers, scanners de chèques, scanners de documents et du bip |
+| **Périphériques** | Prise en charge des téléphones pro, souris, claviers, scanners de chèques, scanners de documents et du badge d'identification personnel (BIP) |
 | **Réseau** | Diagnostic des dysfonctionnements réseau, notamment au niveau des câbles RJ45 |
 | **Tickets** | Création d'un ticket pour chaque problème résolu, puis clôture une fois l'intervention terminée |
-| **Escalade** | Transfert au niveau 2 si le problème n'est pas résolu, ou aux mainteneurs EIS pour tout problème matériel (casse, dysfonctionnement…) qui ne peut pas se régler à distance |
+| **Escalade** | Transfert au niveau 2 si le problème n'est pas résolu, ou au mainteneur EIS qui intervient pour tout problème matériel (casse, dysfonctionnement…) qui ne peut pas se régler à distance |
 
 **Matériel géré**
 
 <p>
-<img src="https://img.shields.io/badge/PC%20portables%20pro-9200f8?style=flat-square" alt="PC portables professionnels">
-<img src="https://img.shields.io/badge/Unit%C3%A9s%20centrales-9200f8?style=flat-square" alt="Unités centrales">
-<img src="https://img.shields.io/badge/%C3%89crans%20d%C3%A9port%C3%A9s-9200f8?style=flat-square" alt="Écrans déportés">
-<img src="https://img.shields.io/badge/Docking-9200f8?style=flat-square" alt="Docking">
-<img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phones%20pro-9200f8?style=flat-square" alt="Téléphones professionnels">
-<img src="https://img.shields.io/badge/Souris-9200f8?style=flat-square" alt="Souris">
-<img src="https://img.shields.io/badge/Claviers-9200f8?style=flat-square" alt="Claviers">
-<img src="https://img.shields.io/badge/C%C3%A2bles%20RJ45-9200f8?style=flat-square" alt="Câbles RJ45 (réseau)">
-<img src="https://img.shields.io/badge/Scanners%20de%20ch%C3%A8ques-9200f8?style=flat-square" alt="Scanners de chèques">
-<img src="https://img.shields.io/badge/Scanners%20de%20documents-9200f8?style=flat-square" alt="Scanners de documents">
-<img src="https://img.shields.io/badge/Bip-9200f8?style=flat-square" alt="Bip">
+<img src="https://img.shields.io/badge/PC%20portables%20pro-fc5d5d?style=flat-square" alt="PC portables professionnels">
+<img src="https://img.shields.io/badge/Unit%C3%A9s%20centrales-fc5d5d?style=flat-square" alt="Unités centrales">
+<img src="https://img.shields.io/badge/%C3%89crans%20d%C3%A9port%C3%A9s-fc5d5d?style=flat-square" alt="Écrans déportés">
+<img src="https://img.shields.io/badge/Docking-fc5d5d?style=flat-square" alt="Docking">
+<img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phones%20pro-fc5d5d?style=flat-square" alt="Téléphones professionnels">
+<img src="https://img.shields.io/badge/Souris-fc5d5d?style=flat-square" alt="Souris">
+<img src="https://img.shields.io/badge/Claviers-fc5d5d?style=flat-square" alt="Claviers">
+<img src="https://img.shields.io/badge/C%C3%A2bles%20RJ45-fc5d5d?style=flat-square" alt="Câbles RJ45 (réseau)">
+<img src="https://img.shields.io/badge/Scanners%20de%20ch%C3%A8ques-fc5d5d?style=flat-square" alt="Scanners de chèques">
+<img src="https://img.shields.io/badge/Scanners%20de%20documents-fc5d5d?style=flat-square" alt="Scanners de documents">
+<img src="https://img.shields.io/badge/Badge%20d%27identification%20%28BIP%29-fc5d5d?style=flat-square" alt="Badge d'identification personnel (BIP)">
 </p>
 
 ---
@@ -100,7 +100,7 @@ En parallèle de mon BTS, je suis en **alternance au CCS SAM du Crédit Mutuel**
 <p align="center"><img src="assets/sp4wn-5.svg" alt="05 Contact" width="100%"></p>
 
 <p>
-  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-9200f8?style=for-the-badge&labelColor=080808" alt="Portfolio"></a>
+  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-fc5d5d?style=for-the-badge&labelColor=080808" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/angelo-ventura-de-sousa-421104439"><img src="https://img.shields.io/badge/LinkedIn-Angelo%20Ventura%20De%20Sousa-f5f5f0?style=for-the-badge&labelColor=080808" alt="LinkedIn"></a>
 </p>
 
