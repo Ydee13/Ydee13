@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-9200f8?style=for-the-badge&labelColor=080808" alt="Portfolio angelovds.me"></a>
+  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-fc5d5d?style=for-the-badge&labelColor=080808" alt="Portfolio angelovds.me"></a>
   <a href="https://www.linkedin.com/in/angelo-ventura-de-sousa-421104439"><img src="https://img.shields.io/badge/LinkedIn-Mon%20profil-f5f5f0?style=for-the-badge&labelColor=080808" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Alternance-CCS%20·%20Crédit%20Mutuel%20Alliance%20Fédérale-9200f8?style=for-the-badge&labelColor=080808" alt="En alternance chez CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
+  <img src="https://img.shields.io/badge/Alternance-CCS%20·%20Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="En alternance chez CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
 </p>
 
 ---
@@ -21,8 +21,8 @@ Je suis venu à l'informatique par les jeux vidéo et le matériel PC. En format
 <p align="center"><img src="assets/sp4wn-2.svg" alt="02 Alternance" width="100%"></p>
 
 <p>
-<img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-9200f8?style=for-the-badge&labelColor=080808" alt="CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
-<img src="https://img.shields.io/badge/Service-Assistance%20matérielle%20%28SAM%29-9200f8?style=for-the-badge&labelColor=080808" alt="Service assistance matérielle (SAM)">
+<img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
+<img src="https://img.shields.io/badge/Service-Assistance%20matérielle%20%28SAM%29-fc5d5d?style=for-the-badge&labelColor=080808" alt="Service assistance matérielle (SAM)">
 <img src="https://img.shields.io/badge/Appels-CTI%20Barre-f5f5f0?style=for-the-badge&labelColor=080808" alt="Prise d'appels via la CTI Barre">
 <img src="https://img.shields.io/badge/Lieu-Nantes-f5f5f0?style=for-the-badge&labelColor=080808" alt="Nantes">
 </p>
@@ -42,17 +42,17 @@ Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du g
 **Matériel géré**
 
 <p>
-<img src="https://img.shields.io/badge/PC%20portables%20pro-9200f8?style=flat-square" alt="PC portables professionnels">
-<img src="https://img.shields.io/badge/Unit%C3%A9s%20centrales-9200f8?style=flat-square" alt="Unités centrales">
-<img src="https://img.shields.io/badge/%C3%89crans%20d%C3%A9port%C3%A9s-9200f8?style=flat-square" alt="Écrans déportés">
-<img src="https://img.shields.io/badge/Docking-9200f8?style=flat-square" alt="Docking">
-<img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phones%20pro-9200f8?style=flat-square" alt="Téléphones professionnels">
-<img src="https://img.shields.io/badge/Souris-9200f8?style=flat-square" alt="Souris">
-<img src="https://img.shields.io/badge/Claviers-9200f8?style=flat-square" alt="Claviers">
-<img src="https://img.shields.io/badge/C%C3%A2bles%20RJ45-9200f8?style=flat-square" alt="Câbles RJ45 (réseau)">
-<img src="https://img.shields.io/badge/Scanners%20de%20ch%C3%A8ques-9200f8?style=flat-square" alt="Scanners de chèques">
-<img src="https://img.shields.io/badge/Scanners%20de%20documents-9200f8?style=flat-square" alt="Scanners de documents">
-<img src="https://img.shields.io/badge/Badge%20d%27identification%20%28BIP%29-9200f8?style=flat-square" alt="Badge d'identification personnel (BIP)">
+<img src="https://img.shields.io/badge/PC%20portables%20pro-fc5d5d?style=flat-square" alt="PC portables professionnels">
+<img src="https://img.shields.io/badge/Unit%C3%A9s%20centrales-fc5d5d?style=flat-square" alt="Unités centrales">
+<img src="https://img.shields.io/badge/%C3%89crans%20d%C3%A9port%C3%A9s-fc5d5d?style=flat-square" alt="Écrans déportés">
+<img src="https://img.shields.io/badge/Docking-fc5d5d?style=flat-square" alt="Docking">
+<img src="https://img.shields.io/badge/T%C3%A9l%C3%A9phones%20pro-fc5d5d?style=flat-square" alt="Téléphones professionnels">
+<img src="https://img.shields.io/badge/Souris-fc5d5d?style=flat-square" alt="Souris">
+<img src="https://img.shields.io/badge/Claviers-fc5d5d?style=flat-square" alt="Claviers">
+<img src="https://img.shields.io/badge/C%C3%A2bles%20RJ45-fc5d5d?style=flat-square" alt="Câbles RJ45 (réseau)">
+<img src="https://img.shields.io/badge/Scanners%20de%20ch%C3%A8ques-fc5d5d?style=flat-square" alt="Scanners de chèques">
+<img src="https://img.shields.io/badge/Scanners%20de%20documents-fc5d5d?style=flat-square" alt="Scanners de documents">
+<img src="https://img.shields.io/badge/Badge%20d%27identification%20%28BIP%29-fc5d5d?style=flat-square" alt="Badge d'identification personnel (BIP)">
 </p>
 
 ---
@@ -100,7 +100,7 @@ Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du g
 <p align="center"><img src="assets/sp4wn-5.svg" alt="05 Contact" width="100%"></p>
 
 <p>
-  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-9200f8?style=for-the-badge&labelColor=080808" alt="Portfolio"></a>
+  <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-fc5d5d?style=for-the-badge&labelColor=080808" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/angelo-ventura-de-sousa-421104439"><img src="https://img.shields.io/badge/LinkedIn-Angelo%20Ventura%20De%20Sousa-f5f5f0?style=for-the-badge&labelColor=080808" alt="LinkedIn"></a>
 </p>
 
