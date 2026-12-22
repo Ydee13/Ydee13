@@ -23,21 +23,23 @@ Je suis venu à l'informatique par les jeux vidéo et le matériel PC. En format
 <p>
 <img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
 <img src="https://img.shields.io/badge/Service-Assistance%20matérielle%20%28SAM%29-fc5d5d?style=for-the-badge&labelColor=080808" alt="Service assistance matérielle (SAM)">
-<img src="https://img.shields.io/badge/Appels-CTI%20Barre-f5f5f0?style=for-the-badge&labelColor=080808" alt="Prise d'appels via la CTI Barre">
+<img src="https://img.shields.io/badge/Appels-CTI%20Barre-f5f5f0?style=for-the-badge&labelColor=080808" alt="Traitement des appels via la « CTI Barre »">
 <img src="https://img.shields.io/badge/Lieu-Nantes-f5f5f0?style=for-the-badge&labelColor=080808" alt="Nantes">
 </p>
 
-Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du groupe « Crédit Mutuel Alliance Fédérale »**, dans le service **assistance matérielle (SAM)**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne. De notre côté, on **décroche via la CTI Barre**, directement depuis notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie au **mainteneur (EIS)**, qui intervient sur place.
+Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du groupe « Crédit Mutuel Alliance Fédérale »**, dans le service **assistance matérielle (SAM)**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne **« appel assistance »**. De notre côté, on **décroche via la « CTI Barre »**, directement depuis notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie au **« mainteneur » (EIS)**, qui intervient sur place.
+
+L'entreprise me permet aussi d'apprendre **le monde du travail** : le savoir-être, la ponctualité, la rigueur et le travail en équipe.
 
 | Mission | Ce que je fais |
 |---|---|
-| **Prise d'appels** | Réponse aux appels des collaborateurs en décrochant via la CTI Barre depuis mon poste de travail, puis prise en charge de leur problème |
+| **Traitement des appels** | Je traite les appels des collaborateurs sur la ligne « appel assistance », en décrochant via la « CTI Barre » depuis mon poste de travail, puis je prends en charge leur problème |
 | **Assistance à distance** | Prise en main à distance des postes pour diagnostiquer et résoudre les problèmes, sans se déplacer |
 | **Postes de travail** | Diagnostic et dépannage des PC portables professionnels, des unités centrales, des écrans déportés et des dockings |
 | **Périphériques** | Prise en charge des téléphones pro, souris, claviers, scanners de chèques, scanners de documents et du badge d'identification personnel (BIP) |
 | **Réseau** | Diagnostic des dysfonctionnements réseau, notamment au niveau des câbles RJ45 |
 | **Tickets** | Création d'un ticket pour chaque problème résolu, puis clôture une fois l'intervention terminée |
-| **Escalade** | Transfert au niveau 2 si le problème n'est pas résolu, ou au mainteneur EIS qui intervient pour tout problème matériel (casse, dysfonctionnement…) qui ne peut pas se régler à distance |
+| **Escalade** | Transfert au niveau 2 si le problème n'est pas résolu, ou au « mainteneur » EIS qui intervient pour tout problème matériel (casse, dysfonctionnement…) qui ne peut pas se régler à distance |
 
 **Matériel géré**
 
