@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://angelovds.me"><img src="https://img.shields.io/badge/Portfolio-angelovds.me-fc5d5d?style=for-the-badge&labelColor=080808" alt="Portfolio angelovds.me"></a>
   <a href="https://www.linkedin.com/in/angelo-ventura-de-sousa-421104439"><img src="https://img.shields.io/badge/LinkedIn-Mon%20profil-f5f5f0?style=for-the-badge&labelColor=080808" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Alternance-CCS%20·%20Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="En alternance chez CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
+  <img src="https://img.shields.io/badge/Alternance-CCS%20·%20Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="En alternance chez CCS (Centre de Conseil et de Service), filiale du groupe Crédit Mutuel Alliance Fédérale">
 </p>
 
 ---
@@ -21,13 +21,13 @@ Je suis venu à l'informatique par les jeux vidéo et le matériel PC. En format
 <p align="center"><img src="assets/sp4wn-2.svg" alt="02 Alternance" width="100%"></p>
 
 <p>
-<img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="CCS, filiale du groupe Crédit Mutuel Alliance Fédérale">
+<img src="https://img.shields.io/badge/CCS-Crédit%20Mutuel%20Alliance%20Fédérale-fc5d5d?style=for-the-badge&labelColor=080808" alt="CCS (Centre de Conseil et de Service), filiale du groupe Crédit Mutuel Alliance Fédérale">
 <img src="https://img.shields.io/badge/Service-Assistance%20matérielle%20%28SAM%29-fc5d5d?style=for-the-badge&labelColor=080808" alt="Service assistance matérielle (SAM)">
 <img src="https://img.shields.io/badge/Appels-CTI%20Barre-f5f5f0?style=for-the-badge&labelColor=080808" alt="Traitement des appels via la « CTI Barre »">
 <img src="https://img.shields.io/badge/Lieu-Nantes-f5f5f0?style=for-the-badge&labelColor=080808" alt="Nantes">
 </p>
 
-Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » du groupe « Crédit Mutuel Alliance Fédérale »**, dans le service **assistance matérielle (SAM)**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne **« appel assistance »**. De notre côté, on **décroche via la « CTI Barre »**, directement depuis notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie au **« mainteneur » (EIS)**, qui intervient sur place.
+Dans le cadre de mon BTS, je suis en **alternance dans la filiale « CCS » (Centre de Conseil et de Service) du groupe « Crédit Mutuel Alliance Fédérale »**, dans le service **assistance matérielle (SAM)**. Avec l'équipe, on gère **à distance** le matériel informatique des collaborateurs. Les collaborateurs appellent notre ligne **« appel assistance »**. De notre côté, on **décroche via la « CTI Barre »**, directement depuis notre **poste de travail**. On traite ensuite leur demande depuis ce même PC. Quand le problème est résolu, on crée un **ticket** et on le clôture. Sinon, on le fait suivre au **niveau 2**. Et dès que c'est un problème matériel (casse, dysfonctionnement…), bref tout ce qui ne peut pas se régler à distance, on l'envoie au **« mainteneur » (EIS)**, qui intervient sur place.
 
 L'entreprise me permet aussi d'apprendre **le monde du travail** : le savoir-être, la ponctualité, la rigueur et le travail en équipe.
 
